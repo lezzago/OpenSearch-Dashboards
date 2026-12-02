@@ -1,0 +1,1 @@
+Rough mockups for opensearch-project/OpenSearch-Dashboards#13276 (dataset types declaring which features they support). For discussion only, not final designs. `acme-logs`, `acme-metrics` and `web-logs-*` are example names.
